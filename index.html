@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#090a0f" />
+    <title>GameVault - Jogos para Android</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22><rect width=%2264%22 height=%2264%22 rx=%2216%22 fill=%22%23a7ff3f%22/><text x=%2232%22 y=%2241%22 text-anchor=%22middle%22 font-family=%22Arial%22 font-size=%2224%22 font-weight=%22bold%22 fill=%22%23090a0f%22>GV</text></svg>" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#" aria-label="GameVault inicio">
+        <span class="brand-mark">GV</span>
+        <span>Game<span>Vault</span></span>
+      </a>
+      <nav class="nav" aria-label="Navegacao principal">
+        <a class="active" href="#catalogo">Catalogo</a>
+        <a href="#novidades">Novidades</a>
+        <a href="#como-baixar">Como baixar</a>
+      </nav>
+      <button class="icon-button" id="themeButton" aria-label="Alternar tema" title="Alternar tema">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-.4-.03-.8-.08-1.18A7 7 0 0 1 12.18 3.08 9 9 0 0 0 12 3Z"/></svg>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span></span> Biblioteca Android</span>
+          <h1>Escolha seu jogo.<br /><em>Comece a jogar.</em></h1>
+          <p>Encontre APKs organizados, rápidos para baixar e prontos para sua próxima aventura.</p>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orb orb-one"></div>
+          <div class="orb orb-two"></div>
+          <div class="phone-card">
+            <div class="phone-screen">
+              <div class="game-logo">GV</div>
+              <div class="phone-lines"><i></i><i></i><i></i></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog" id="catalogo">
+        <div class="catalog-head">
+          <div>
+            <span class="section-label">EXPLORE</span>
+            <h2>Jogos em destaque</h2>
+          </div>
+          <div class="search-wrap">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6"/><path d="m16 16 4 4"/></svg>
+            <input id="searchInput" type="search" placeholder="Buscar jogos" aria-label="Buscar jogos" />
+          </div>
+        </div>
+
+        <div class="filters" id="filters" aria-label="Filtrar por categoria">
+          <button class="filter active" data-category="Todos">Todos</button>
+          <button class="filter" data-category="Acao">Ação</button>
+          <button class="filter" data-category="Aventura">Aventura</button>
+          <button class="filter" data-category="Corrida">Corrida</button>
+          <button class="filter" data-category="Esportes">Esportes</button>
+        </div>
+
+        <div class="game-grid" id="gameGrid" aria-live="polite"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          Nenhum jogo encontrado.
+        </div>
+      </section>
+
+      <section class="steps" id="como-baixar">
+        <div>
+          <span class="step-number">01</span>
+          <h3>Escolha o jogo</h3>
+          <p>Use os filtros ou a busca para encontrar o título.</p>
+        </div>
+        <div>
+          <span class="step-number">02</span>
+          <h3>Acesse o Drive</h3>
+          <p>O botão leva você ao arquivo hospedado no Google Drive.</p>
+        </div>
+        <div>
+          <span class="step-number">03</span>
+          <h3>Instale no Android</h3>
+          <p>Permita fontes externas nas configurações do aparelho.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand" href="#"><span class="brand-mark">GV</span><span>Game<span>Vault</span></span></a>
+      <p>Distribua apenas arquivos que você possui autorização para compartilhar.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
