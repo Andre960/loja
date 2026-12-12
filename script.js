@@ -4,7 +4,7 @@ const games = [
     category: "Acao",
     size: "1.2 GB",
     rating: "4.8",
-    driveUrl: "https://drive.google.com/",
+    driveUrl: "https://drive.google.com/drive/folders/1-gB5gKWV17j5DONsk9lvV5ODe2Xyk39A",
     cover: "linear-gradient(135deg, #263b19, #10140d)"
   },
   {
