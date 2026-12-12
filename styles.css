@@ -1,3 +1,4 @@
+
 :root {
   --bg: #090a0f;
   --surface: #11131b;
@@ -217,6 +218,7 @@ a { color: inherit; text-decoration: none; }
 
 .game-cover { height: 190px; position: relative; overflow: hidden; background: #1b1d27; }
 .game-cover::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 45%, rgba(8,9,14,.75)); }
+
 .game-cover-art {
   width: 100%;
   height: 100%;
@@ -225,6 +227,7 @@ a { color: inherit; text-decoration: none; }
   position: relative;
   isolation: isolate;
 }
+
 .game-cover-art::before {
   content: "";
   width: 82px;
@@ -236,15 +239,12 @@ a { color: inherit; text-decoration: none; }
   transform: rotate(-8deg);
   backdrop-filter: blur(8px);
 }
+
+/* GV removido das capas */
 .game-cover-art::after {
-  content: "GV";
-  position: absolute;
-  color: #fff;
-  font-size: 22px;
-  font-weight: 800;
-  transform: rotate(-8deg);
-  text-shadow: 0 3px 15px rgba(0,0,0,.25);
+  content: none;
 }
+
 .game-tag {
   position: absolute;
   z-index: 2;
@@ -266,6 +266,7 @@ a { color: inherit; text-decoration: none; }
 .game-info h3 { margin: 0; font-size: 16px; line-height: 1.25; }
 .rating { color: var(--accent); font-size: 12px; font-weight: 800; white-space: nowrap; }
 .game-meta { margin: 8px 0 14px; color: var(--muted); font-size: 12px; }
+
 .download-button {
   width: 100%;
   height: 42px;
@@ -284,6 +285,7 @@ a { color: inherit; text-decoration: none; }
 }
 .download-button:hover { background: #baff62; transform: scale(.98); }
 .download-button svg { width: 16px; fill: none; stroke: currentColor; stroke-width: 2; }
+
 .empty-state { padding: 60px 20px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 18px; }
 
 .steps {
